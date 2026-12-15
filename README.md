@@ -12,6 +12,7 @@ Solutions are grouped into pattern-based folders matching the NeetCode 150 progr
 neetcode-150-python/
 ├── 01-arrays-and-hashing/
 │   └── 01_contains_duplicate.py
+│   └── 02_Valid_Anagram.py
 ├── 02-two-pointers/
 ├── 03-sliding-window/
 ├── 04-stack/
